@@ -1,0 +1,978 @@
+.main-banner-content {
+    text-align: right;
+}
+.semental-nav .navbar .navbar-nav {
+    margin-right: auto;
+    margin-left: 0;
+}
+.semental-nav .others-options {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.about-content {
+    text-align: right;
+}
+.about-content ul {
+    padding-right: 0;
+}
+.about-image::before {
+    right: 0;
+    left: auto;
+}
+.about-image {
+    padding-right: 30px;
+    padding-left: 0;
+    text-align: right;
+}
+.about-content span::before {
+    right: -43px;
+    left: auto;
+}
+.horse-box1 {
+    left: 0;
+    right: auto
+}
+.single-courses .courses-content {
+    text-align: right;
+}
+.single-courses .courses-content .read-more::before {
+    right: 0;
+    left: auto;
+}
+.horse-box3 {
+    right: 0;
+    left: auto;
+}
+.horse-box4 {
+    left: 0;
+    right: auto;
+}
+.single-stallions .stallions-content {
+    margin-right: auto;
+    margin-left: 4px;
+    text-align: right;
+}
+.single-blog-post .post-image .author {
+    left: auto;
+    right: 0;
+}
+.single-blog-post .post-content {
+    text-align: right;
+}
+.horse-box5 {
+    right: 0;
+    left: auto;
+}
+.horse-box6 {
+    left: 0;
+    right: auto;
+}
+.subscribe-content {
+    padding-left: 0;
+    text-align: right;
+}
+.subscribe-content form .form-group {
+    float: right;
+    padding-left: 15px;
+    padding-right: 0;
+}
+.single-footer-widget {
+    text-align: right;
+}
+.single-footer-widget .working-hours {
+    padding-right: 0;
+}
+.single-footer-widget .contact-info {
+    padding-right: 0;
+}
+.single-footer-widget .services-list {
+    padding-right: 0;
+}
+.single-footer-widget .social {
+    padding-right: 0;
+}
+.copyright-area {
+    text-align: right;
+}
+.copyright-area ul {
+    padding-right: 0;
+    text-align: left;
+}
+.copyright-area ul li {
+    margin-right: 18px;
+    margin-left: 0;
+}
+.copyright-area ul li::before {
+    right: -13px;
+    left: auto;
+}
+.semental-nav .navbar .navbar-nav .nav-item .dropdown-menu {
+    right: 0;
+    left: auto;
+    text-align: right;
+}
+.semental-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu {
+    right: 220px;
+    left: auto;
+}
+.rev_slider_wrapper, .rev_slider_wrapper * {
+    direction:ltr;
+}
+.page-title-content ul {
+    padding-right: 0;
+}
+.page-title-content ul li:first-child {
+    margin-right: 0;
+    margin-left: 12px;
+}
+.page-title-content ul li:last-child {
+    margin-left: 0;
+    margin-right: 12px;
+}
+.page-title-content ul li::before {
+    right: -20px;
+    left: auto;
+}
+.courses-details .article-header {
+    text-align: right;
+}
+.courses-details .article-header .entry-meta li {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.widget-area .widget_search form .search-submit {
+    left: 0;
+    right: auto;
+}
+.widget-area .widget .widget-title {
+    text-align: right;
+}
+.widget-area .widget_semental_posts_thumb .item {
+    text-align: right;
+}
+.widget-area .widget_semental_posts_thumb .item .thumb {
+    float: right;
+    margin-left: 15px;
+    margin-right: 0;
+}
+.widget-area .widget_recent_comments ul {
+    text-align: right;
+}
+.widget-area .widget_recent_comments ul li {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.widget-area .widget_recent_comments ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_recent_entries ul {
+    text-align: right;
+}
+.widget-area .widget_recent_entries ul li {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.widget-area .widget_recent_entries ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_archive ul {
+    text-align: right;
+}
+.widget-area .widget_archive ul li {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.widget-area .widget_archive ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_categories ul {
+    text-align: right;
+}
+.widget-area .widget_categories ul li {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.widget-area .widget_categories ul li::before {
+    right: 0;
+    left: auto;
+}
+.widget-area .widget_meta ul {
+    text-align: right;
+}
+.widget-area .widget_meta ul li {
+    padding-right: 18px;
+    padding-left: 0;
+}
+.widget-area .widget_meta ul li::before {
+    right: 0;
+    left: auto;
+}
+.tagcloud {
+    text-align: right;
+}
+.courses-details .article-content {
+    text-align: right;
+}
+blockquote {
+    padding: 30px 70px 30px 30px !important;
+}
+blockquote::before {
+    right: 30px;
+    left: auto;
+}
+.courses-details .article-content .what-you-will-learn {
+    padding-right: 0;
+}
+.col-lg-6.horse-details {
+    text-align: right;
+}
+.tab .tabs_item .horse-details .horse-features {
+    padding-right: 0;
+}
+.tab .tabs_item .horse-details .horse-features li {
+    padding-right: 20px;
+    padding-left: 0;
+}
+.tab .tabs_item .horse-details .horse-features li::before {
+    right: 0;
+    left: auto;
+}
+.tab .tabs_item .horse-details .horse-info li {
+    float: right;
+}
+.tab .tabs_item .horse-details .horse-info {
+    padding-right: 0;
+}
+.tab .tabs_item .horse-details .horse-pedigree li {
+    float: right;
+}
+.tab .tabs_item .horse-details .horse-pedigree {
+    padding-right: 0;
+}
+.tab .tabs_item .horse-details .race-record {
+    padding-right: 0;
+}
+.products-content {
+    text-align: center;
+}
+.productsQuickView .modal-content .products-content .product-meta span {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.products-details {
+    text-align: right;
+}
+.products-details form .quantity span {
+    padding-left: 10px;
+    padding-right: 0;
+}
+.products-details form .quantity {
+    padding-left: 10px;
+    padding-right: 0;
+}
+.products-details .products-share-social span {
+    margin-left: 10px;
+    margin-right: 0;
+}
+.products-details-tabs .content .additional-information {
+    text-align: right;
+}
+.products-details-tabs .content .products-reviews {
+    text-align: right;
+}
+.cart-totals {
+    text-align: right;
+}
+.cart-totals ul li span {
+    float: left;
+}
+.cart-table table tbody tr td.product-subtotal .remove {
+    float: left;
+}
+.cart-table table tbody tr td.product-subtotal {
+    text-align: right;
+}
+.cart-table table thead tr th {
+    text-align: right;
+}
+.cart-table table tbody tr td {
+    text-align: right;
+}
+.text-right {
+    text-align: left !important;
+}
+.continue-shopping-box {
+    text-align: right;
+}
+.user-actions {
+    text-align: right;
+}
+.order-details {
+    text-align: right;
+}
+.billing-details {
+    text-align: right;
+}
+.order-details .order-table table thead tr th {
+    text-align: right;
+}
+.order-details .order-table table tbody tr td {
+    text-align: right;
+}
+.order-details .payment-method p [type="radio"]:checked + label, .order-details .payment-method p [type="radio"]:not(:checked) + label {
+    padding-right: 28px;
+    padding-left: 0;
+}
+.order-details .payment-method p [type="radio"]:checked + label::before, .order-details .payment-method p [type="radio"]:not(:checked) + label::before {
+    left: auto;
+    right: 0;
+}
+.order-details .payment-method p [type="radio"]:checked + label::after, .order-details .payment-method p [type="radio"]:not(:checked) + label::after {
+    right: 3px;
+    left: auto;
+}
+.single-pricing .features-list ul {
+    padding-right: 0;
+}
+.form-check {
+    padding-right: 1.25rem;
+    padding-left: 0;
+}
+.form-check-input {
+    margin-right: -1.25rem;
+    margin-left: 0;
+}
+.login-form form .form-group .form-control {
+    padding-right: 55px;
+    padding-left: 0;
+    text-align: right;
+}
+.login-form form .form-group label {
+    right: 0;
+    left: auto;
+    border-left: 1px solid #e6dede;
+    border-right: none !important;
+}
+.signup-form form .form-group .remember-me {
+    float: right;
+    text-align: right;
+}
+.signup-form form .form-group .form-control {
+    padding-right: 55px;
+    padding-left: 0;
+}
+.signup-form form .form-group label {
+    right: 0;
+    left: auto;
+    border-left: 1px solid #e6dede;
+    border-right: none;
+}
+.coming-soon-content form .submit-btn {
+    left: 3px;
+    right: auto;
+}
+.faq-accordion {
+    text-align: right;
+}
+.faq-accordion .accordion .accordion-item .accordion-title i {
+    left: 15px;
+    right: auto;
+}
+.blog-details .article-content {
+    text-align: right;
+}
+.blog-details .article-content .category li {
+    margin-left: 4px;
+    margin-right: 0;
+}
+.blog-details .article-content .entry-meta li {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.comments-area .comment-respond {
+    text-align: right;
+}
+.comments-area .comment-respond .comment-form-cookies-consent {
+    float: right;
+    padding-right: 20px;
+    padding-left: 0;
+}
+.comments-area .comment-respond .comment-form-cookies-consent input {
+    right: 0;
+    left: auto;
+}
+.comments-area {
+    text-align: right;
+}
+.comments-area .comment-body {
+    margin-right: 65px;
+    margin-left: 0;
+}
+.comments-area .comment-author .avatar {
+    right: -65px;
+    left: auto;
+}
+.comments-area .children {
+    margin-right: 25px;
+    margin-left: 0;
+}
+.blog-details .article-header {
+    text-align: right;
+}
+.blog-details .article-header .entry-meta li {
+    margin-left: 15px;
+    margin-right: 0;
+}
+.contact-area .section-title {
+    text-align: right;
+}
+form#contactForm {
+    text-align: right;
+}
+.text-danger {
+    text-align: right !important;
+}
+.contact-sidebar .contact-item {
+    padding-right: 52px;
+    padding-left: 0;
+    text-align: right;
+}
+.contact-sidebar .contact-item .icon {
+    right: 0;
+    left: auto;
+}
+.single-blog-post .post-content .read-more:hover i, .single-blog-post .post-content .read-more:focus i {
+    right: 100%;
+    left: auto;
+}
+.single-blog-post .post-content .read-more i {
+    right: 50%;
+    left: auto;
+}
+.single-stallions .stallions-content .view-details:hover i, .single-stallions .stallions-content .view-details:focus i {
+    right: 100%;
+    left: auto;
+}
+.single-stallions .stallions-content .view-details i {
+    right: 50%;
+    left: auto;
+}
+.single-process {
+    padding-right: 96px;
+    padding-left: 0;
+    text-align: right;
+}
+.single-process .icon {
+    right: 0;
+    left: auto;
+}
+.single-process span {
+    right: 0;
+    left: auto;
+}
+.single-instructor .social ul {
+    left: 35px;
+}
+.single-process::before {
+    background-position: left center;
+}
+.single-events .events-content {
+    text-align: right;
+}
+.semental-nav .navbar .navbar-nav .nav-item .dropdown-menu {
+    width: 225px !important;
+}
+
+/* Start "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+
+.navbar-area-with-position-fixed .semental-nav .others-options {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.navbar-area-with-position-fixed .semental-nav .others-options .option-item {
+    margin-left: 25px;
+    margin-right: 0;
+}
+.navbar-area-with-position-fixed .semental-nav .others-options .option-item:last-child {
+    margin-left: 0;
+}
+.search-overlay.search-popup {
+    left: 12%;
+    right: auto;
+}
+.search-overlay.search-popup .search-form .search-button {
+    left: 0;
+    right: auto;
+}
+.navbar-area-with-position-fixed .semental-nav .others-options .option-item .cart-btn a span {
+    left: 0;
+    right: auto;
+}
+.navbar-brand {
+    margin-right: 0;
+}
+.horse-ranch-slides-content .slides-btn li {
+    margin-left: 20px;
+    margin-right: 0;
+}
+.horse-ranch-slides-content .slides-btn li:last-child {
+    margin-left: 0;
+}
+.horse-ranch-slides-content .slides-btn li .video-btn i {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.horse-ranch-slides-area .say-hello-content i {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.horse-ranch-slides-area .say-hello-content {
+    left: 55px;
+    right: auto;
+}
+.features-style-card .features-content .read-more-btn {
+    padding: 5.8px 48px 5.8px 0;
+}
+.features-style-card .features-content .read-more-btn i {
+    right: 0;
+    left: auto;
+}
+.about-wrap-content {
+    margin-left: -65px;
+    margin-right: 0;
+}
+.about-wrap-content .wrap-list li {
+    padding: 15px 45px 15px 15px;
+}
+.about-wrap-content .wrap-list li i {
+    right: 15px;
+    left: auto;
+}
+.horse-society-card .horse-society-content {
+    padding-right: 120px;
+    padding-left: 0;
+}
+.horse-society-card .horse-society-content .icon-image {
+    right: 0;
+    left: auto;
+}
+.feedback-wrap-card .info .title {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.feedback-wrap-card .rating-list li {
+    margin-left: 2px;
+    margin-right: 0;
+}
+.feedback-wrap-card .rating-list li:last-child {
+    margin-left: 0;
+}
+.subscribe-wrap-content .newsletter-form button {
+    left: 0;
+    right: auto;
+}
+.subscribe-wrap-content .newsletter-form .input-newsletter {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.single-footer-widget .services-list li a::before {
+    right: 0;
+    left: auto;
+}
+.footer-wrap-area .single-footer-widget .services-list li {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.single-footer-widget .services-list li a:hover, .single-footer-widget .services-list li a:focus {
+    padding-right: 10px;
+    padding-left: 0;
+}
+.go-top {
+    left: 15px;
+    right: auto;
+}
+.navbar-area-with-position-relative .semental-nav .others-options {
+    margin-right: 15px;
+    margin-left: 0;
+}
+.navbar-area-with-position-relative .semental-nav .others-options .option-item {
+    margin-left: 25px;
+    margin-right: 0;
+}
+.navbar-area-with-position-relative .semental-nav .others-options .option-item:last-child {
+    margin-left: 0;
+}
+.navbar-area-with-position-relative .semental-nav .others-options .option-item .cart-btn a span {
+    left: 0;
+    right: auto;
+}
+.equestrian-club-area .container-fluid {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.equestrian-club-area .say-hello-content {
+    left: 35px;
+    right: auto;
+}
+.equestrian-club-area .say-hello-content i {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.equestrian-club-content {
+    padding-left: 30px;
+    padding-right: 0;
+}
+.equestrian-club-content .banner-btn li {
+    margin-left: 20px;
+    margin-right: 0;
+}
+.equestrian-club-content .banner-btn li:last-child {
+    margin-left: 0;
+}
+.equestrian-club-content .banner-btn li .video-btn i {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.features-style-item .features-image .icon-image {
+    left: 20px;
+    right: auto;
+}
+.ec-about-content {
+    padding-right: 35px;
+    padding-left: 0;
+}
+.ec-about-content .list li {
+    padding: 15px 45px 15px 15px;
+}
+.ec-about-content .list li i {
+    right: 15px;
+    left: auto;
+}
+.funfacts-wrap-inner-box .single-funfacts::before {
+    right: 0;
+    left: auto;
+}
+.funfacts-wrap-inner-box .single-funfacts h2 .small-text {
+    right: -5px;
+    left: auto;
+}
+.pricing-plan-content-list {
+    padding-right: 30px;
+    padding-left: 0;
+}
+.pricing-plan-accordion .accordion .accordion-item .accordion-title {
+    padding-right: 35px;
+    padding-left: 0;
+}
+.pricing-plan-accordion .accordion .accordion-item .accordion-title i {
+    right: 0;
+    left: auto;
+}
+.riding-school-content .banner-btn li {
+    margin-left: 20px;
+    margin-right: 0;
+}
+.riding-school-content .banner-btn li:last-child {
+    margin-left: 0;
+}
+.riding-school-content .banner-btn li .video-btn i {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.riding-school-image {
+    padding-right: 45px;
+    padding-left: 0;
+}
+.riding-school-image::before {
+    right: 15px;
+    left: auto;
+}
+.riding-school-area .say-hello-content {
+    left: 35px;
+    right: auto;
+}
+.riding-school-area .say-hello-content i {
+    margin-left: 8px;
+    margin-right: 0;
+}
+.rs-about-image {
+    padding-left: 30px;
+    padding-right: 0;
+}
+.rs-about-content .list li {
+    padding: 15px 45px 15px 15px;
+}
+.rs-about-content .list li i {
+    right: 15px;
+    left: auto;
+}
+.text-start {
+    text-align: right !important;
+}
+.riding-lessons-image {
+    padding-right: 40px;
+    padding-left: 0;
+}
+.riding-lessons-area::before {
+    right: 0;
+    left: auto;
+}
+.riding-lessons-area::after {
+    left: 0;
+    right: auto;
+}
+.riding-lessons-content {
+    padding-left: 35px;
+    padding-right: 0;
+}
+.riding-lessons-content .lessons-inner-content {
+    padding-right: 120px;
+    padding-left: 0;
+}
+.riding-lessons-content .lessons-inner-content .icon-image {
+    right: 0;
+    left: auto;
+}
+.team-wrap-card .team-image .team-social {
+    left: 25px;
+    right: auto;
+}
+.team-wrap-card .team-image .team-social li {
+    margin-left: 5px;
+    margin-right: 0;
+}
+.team-wrap-card .team-image .team-social li:last-child {
+    margin-left: 0;
+}
+.equestrian-club-shape {
+    right: 0;
+    left: auto;
+}
+.riding-school-banner-shape {
+    right: 0;
+    left: auto;
+}
+.semental-nav .navbar ul {
+    padding-right: 0;
+}
+
+/* End "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+
+/* RTL responsive css*/
+@media only screen and (max-width: 767px) {
+    .mean-container .mean-nav {
+        margin-top: 45px;
+    }
+    .mean-container .mean-nav ul li a {
+        text-align: right;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        padding: 0 !important;
+        left: 15px !important;
+        width: 90% !important;
+        top: 10px !important;
+        right: unset !important;
+        text-align: left !important;
+    }
+    .semental-mobile-nav .logo {
+        right: 15px;
+        left: auto;
+        width: 45%;
+        text-align: right;
+    }
+    .mean-container a.meanmenu-reveal {
+        left: 15px !important;
+        right: auto !important;
+        padding: 8px 15px 0 0;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        padding: 0 !important;
+        right: 15px !important;
+        width: 90% !important;
+        top: 10px !important;
+    }
+    .single-process {
+        padding-right: 85px !important;
+        padding-left: 0 !important;
+    }
+    .comments-area .comment-author .avatar {
+        left: -65px;
+        right: auto;
+    }
+    .comments-area .comment-body {
+        margin-right: 0 !important;
+    }
+    .comments-area .children {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+    blockquote::before {
+        right: 30px !important;
+        left: auto !important;
+    }
+    .faq-accordion .accordion .accordion-item .accordion-title {
+        font-size: 15px !important;
+        padding: 12px 11px 12px 15px !important;
+    }
+    .tab .tabs {
+        padding-right: 0;
+    } 
+    
+    /* Start "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+
+    .about-wrap-content {
+        margin-left: 0;
+    }
+    .about-wrap-content .wrap-list li {
+        padding: 15px 32px 15px 15px;
+    }
+    .horse-society-card .horse-society-content {
+        padding-right: 85px;
+    }
+    .copyright-area {
+        text-align: center;
+    }
+    .copyright-area ul {
+        text-align: center;
+    }
+    .equestrian-club-area .container-fluid {
+        padding-right: var(--bs-gutter-x, 0.75rem);
+        padding-left: var(--bs-gutter-x, 0.75rem);
+    }
+    .ec-about-content {
+        padding-right: 0;
+    }
+    .pricing-plan-content-list {
+        padding-right: 0;
+    }
+    .riding-school-image {
+        padding-right: 0;
+    }
+    .riding-lessons-content .lessons-inner-content {
+        padding-right: 85px;
+    }
+    .riding-lessons-image {
+        padding-right: 0;
+    }
+    .comments-area .comment-author .avatar {
+        left: 0;
+    }
+    .blog-details .article-content .category li a {
+        padding: 2px 5px;
+    }
+
+    /* End "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+    .semental-mobile-nav .logo {
+        right: 15px;
+        left: auto;
+        width: 45%;
+    }
+    .mean-container a.meanmenu-reveal {
+        left: 15px !important;
+        right: auto !important;
+    }
+    .semental-mobile-nav .logo {
+        text-align: right;
+    }
+    .mean-container .mean-nav ul li a {
+        text-align: right;
+    }
+    .mean-container .mean-nav ul li a.mean-expand {
+        width: 95%;
+        text-align: left;
+    }
+    .tab .tabs {
+        padding-right: 0;
+    }
+
+    /* Start "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+
+    .about-wrap-content {
+        margin-left: 0;
+    }
+    .horse-society-card .horse-society-content {
+        padding-right: 85px;
+    }
+    .equestrian-club-area .container-fluid {
+        padding-right: var(--bs-gutter-x, 0.75rem);
+        padding-left: var(--bs-gutter-x, 0.75rem);
+    }
+    .ec-about-content {
+        padding-right: 0;
+    }
+    .pricing-plan-content-list {
+        padding-right: 0;
+    }
+    .riding-school-image::before {
+        right: 0;
+    }
+    .riding-lessons-image {
+        padding-right: 0;
+    }
+
+    /* End "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .semental-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu {
+        right: auto !important;
+        left: 200px !important;
+    }
+    .semental-nav .navbar .navbar-nav .nav-item .dropdown-menu {
+        width: 210px !important;
+    }
+    .tab .tabs {
+        padding-right: 0;
+    }
+
+    /* Start "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+
+    .navbar-area-with-position-fixed .semental-nav .others-options .option-item {
+        margin-left: 12px;
+    }
+    .about-wrap-content .wrap-list li {
+        padding: 15px 32px 15px 15px;
+    }
+    .horse-society-card .horse-society-content {
+        padding-right: 90px;
+    }
+    .navbar-area-with-position-relative .semental-nav .others-options .option-item {
+        margin-left: 12px;
+    }
+    .ec-about-content {
+        padding-right: 10px;
+    }
+    .rs-about-content .list li {
+        padding: 15px 32px 15px 15px;
+    }
+    /* End "Horse Ranch RTL CSS, "Equestrian Club RTL CSS & Horse Riding School RTL CSS" */
+}
+
+@media only screen and (min-width: 1400px) {
+   
+}
+
+@media only screen and (min-width: 1550px) {
+    .horse-ranch-slides-area .say-hello-content {
+        left: 125px;
+        right: auto;
+    }
+    .equestrian-club-area .container-fluid {
+        padding-right: 100px;
+        padding-left: 0;
+    }
+    .equestrian-club-area .say-hello-content {
+        left: 100px;
+        right: auto;
+    }
+    .riding-school-area .say-hello-content {
+        left: 100px;
+        right: auto;
+    }
+}
